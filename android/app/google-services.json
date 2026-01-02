@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "135412811190",
+    "project_id": "riddle-ai-game",
+    "storage_bucket": "riddle-ai-game.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:135412811190:android:c50a80ee9c7dd2968c2d17",
+        "android_client_info": {
+          "package_name": "com.example.flutter_project_riddler"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWIrW0Tw2fAnYrsf7ugo89NsVLttGGBVY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
